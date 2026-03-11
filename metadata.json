@@ -1,0 +1,7 @@
+{
+  "name": "جمعية خارطة وطن - Khartat Watan Association",
+  "description": "الموقع الرسمي لجمعية خارطة وطن مع نظام متطور للتحقق من الشهادات وإدارة المشاريع الخيرية والتطوعية.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
